@@ -1,0 +1,10 @@
+# raw video and heavy intermediates never go in git
+footage/**/*.mov
+footage/**/*.mp4
+footage/**/*.wav
+projects/**/sec*.mp4
+projects/**/montage.*
+projects/**/snapshots/
+# the one final render per project IS committed
+!projects/**/renders/*.mp4
+.DS_Store
