@@ -25,9 +25,13 @@ at ingest with word-level timings, so finding a quote is
 3. **Cut**: edit against `proxy.mp4`; render the final from the original raw
    file. Use ffmpeg; re-encode at cut points (stream-copy cuts land on
    keyframes and drift).
-4. **Assemble** in `projects/<video-name>/`, render to
-   `renders/<video-name>.mp4`, and ask the human to review it before calling
-   it done.
+4. **Compose**: anything designed — titles, captions, overlays, motion
+   graphics, or the whole video — is a HyperFrames composition (HTML →
+   rendered MP4). Route through the `/hyperframes` skill; if it isn't
+   installed, run `npx hyperframes skills update` first. Plain ffmpeg concat
+   is fine only for graphics-free assembly.
+5. **Ship**: render to `projects/<video-name>/renders/<video-name>.mp4` and
+   ask the human to review it before calling it done.
 
 ## Cutting tips
 
