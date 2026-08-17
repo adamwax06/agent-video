@@ -2,6 +2,9 @@
 
 Edit video by talking to a coding agent. No timeline, no editing software.
 
+**First time? Read [ONBOARDING.md](ONBOARDING.md)** — the non-technical
+walkthrough: add a clip, describe the video, it cuts it.
+
 Two tricks:
 
 1. Every clip you bring in gets **transcribed with word-level timestamps**.

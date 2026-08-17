@@ -12,6 +12,11 @@ at ingest with word-level timings, so finding a quote is
 - `projects/<video-name>/` — one folder per video being made. Final render
   goes in `renders/<video-name>.mp4`.
 - `scripts/ingest.sh` — transcribe + proxy a raw clip.
+- `brand/` (once the user sets one up) — colors, fonts, logos, rules. Read it
+  before styling anything; when the user describes their brand in
+  conversation, persist it here.
+- `components/` — reusable composition snippets. When the user asks to save
+  an element for reuse, put it here and use it by name thereafter.
 
 ## Workflow
 
